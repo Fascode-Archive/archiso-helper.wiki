@@ -1,1 +1,3 @@
-Welcome to the archiso-helper wiki!
+archiso-helperのwikiへようこそ
+
+ここではarchiso-helperを使用してイメージファイルを生成する方法をまとめています。
